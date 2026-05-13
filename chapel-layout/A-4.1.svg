@@ -1,0 +1,486 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36.0in" height="24.0in" viewBox="0 0 288.0 192.0">
+<rect x="0" y="0" width="288.0" height="192.0" fill="#ffffff" stroke="none"/>
+<rect x="0.500" y="0.500" width="287.000" height="191.000" stroke="#000" stroke-width="0.5" fill="none" />
+<rect x="1.200" y="1.200" width="285.600" height="189.600" stroke="#888" stroke-width="0.18" fill="none" />
+<rect x="15.000" y="27.000" width="100.000" height="140.000" stroke="#000" stroke-width="0.5" fill="none" />
+<line x1="15.000" y1="153.000" x2="115.000" y2="153.000" stroke="#000" stroke-width="0.35" fill="none" />
+<line x1="15.000" y1="49.000" x2="115.000" y2="49.000" stroke="#000" stroke-width="0.35" fill="none" />
+<rect x="56.000" y="32.900" width="18.000" height="4.000" stroke="#444" stroke-width="0.35" fill="none" />
+<text x="65.000" y="34.900" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#444" text-anchor="middle" font-weight="normal">PREDELLA  EL 104'-6"</text>
+<rect x="62.000" y="33.400" width="6.000" height="3.000" stroke="#000" stroke-width="0.35" fill="#eee" />
+<text x="65.000" y="34.900" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="middle" font-weight="normal">ALTAR</text>
+<text x="65.000" y="163.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="middle" font-weight="bold">NARTHEX  #1  EL 100'-0"</text>
+<text x="65.000" y="29.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="middle" font-weight="bold">SANCTUARY  #6  EL 103'-0"</text>
+<text x="17.000" y="149.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">NAVE  #5  EL 102'-0"</text>
+<rect x="42.500" y="55.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="57.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="60.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="63.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="66.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="68.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="71.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="74.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="77.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="79.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="82.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="85.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="88.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="90.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="93.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="96.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="99.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="101.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="104.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="107.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="110.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="112.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="42.500" y="115.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<text x="52.250" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 52.250 86.625)">23 pews × 12 = 276</text>
+<rect x="68.000" y="55.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="57.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="60.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="63.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="66.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="68.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="71.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="74.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="77.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="79.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="82.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="85.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="88.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="90.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="93.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="96.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="99.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="101.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="104.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="107.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="110.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="112.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="68.000" y="115.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<text x="77.750" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 77.750 86.625)">23 pews × 12 = 276</text>
+<rect x="28.750" y="55.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="57.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="60.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="63.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="66.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="68.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="71.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="74.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="77.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="79.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="82.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="85.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="88.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="90.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="93.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="96.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="99.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="101.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="104.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="28.750" y="107.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<text x="33.625" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 33.625 82.500)">20 pews × 6 = 120</text>
+<rect x="91.500" y="55.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="57.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="60.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="63.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="66.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="68.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="71.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="74.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="77.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="79.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="82.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="85.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="88.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="90.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="93.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="96.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="99.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="101.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="104.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<rect x="91.500" y="107.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
+<text x="96.375" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 96.375 82.500)">20 pews × 6 = 120</text>
+<text x="65.000" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#a00" text-anchor="middle" font-weight="bold" transform="rotate(-90 65.000 86.625)">CENTER AISLE 6'-0" — EGRESS / DO NOT OCCUPY</text>
+<text x="40.500" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.8" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 40.500 86.625)">AISLE 4'-0"</text>
+<text x="89.500" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.8" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 89.500 86.625)">AISLE 4'-0"</text>
+<text x="65.000" y="52.000" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal">FRONT CROSS-AISLE 6'-0"  (Communion / Processional)</text>
+<text x="65.000" y="150.000" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal">REAR CROSS-AISLE 6'-0"  (Primary Egress)</text>
+<rect x="15.000" y="49.000" width="18.000" height="6.000" stroke="#a00" stroke-width="0.35" fill="#fff5f0" stroke-dasharray="0.6,0.4" />
+<clipPath id="clip_10367071"><rect x="15.000" y="49.000" width="18.000" height="6.000" /></clipPath><g clip-path="url(#clip_10367071)">
+<line x1="-25.800" y1="55.000" x2="10.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-25.800" y1="49.000" x2="10.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-24.600" y1="55.000" x2="11.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-24.600" y1="49.000" x2="11.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-23.400" y1="55.000" x2="12.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-23.400" y1="49.000" x2="12.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-22.200" y1="55.000" x2="13.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-22.200" y1="49.000" x2="13.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-21.000" y1="55.000" x2="15.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-21.000" y1="49.000" x2="15.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-19.800" y1="55.000" x2="16.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-19.800" y1="49.000" x2="16.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-18.600" y1="55.000" x2="17.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-18.600" y1="49.000" x2="17.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-17.400" y1="55.000" x2="18.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-17.400" y1="49.000" x2="18.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-16.200" y1="55.000" x2="19.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-16.200" y1="49.000" x2="19.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-15.000" y1="55.000" x2="21.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-15.000" y1="49.000" x2="21.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-13.800" y1="55.000" x2="22.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-13.800" y1="49.000" x2="22.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-12.600" y1="55.000" x2="23.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-12.600" y1="49.000" x2="23.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-11.400" y1="55.000" x2="24.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-11.400" y1="49.000" x2="24.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-10.200" y1="55.000" x2="25.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-10.200" y1="49.000" x2="25.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-9.000" y1="55.000" x2="27.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-9.000" y1="49.000" x2="27.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-7.800" y1="55.000" x2="28.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-7.800" y1="49.000" x2="28.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-6.600" y1="55.000" x2="29.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-6.600" y1="49.000" x2="29.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-5.400" y1="55.000" x2="30.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-5.400" y1="49.000" x2="30.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-4.200" y1="55.000" x2="31.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-4.200" y1="49.000" x2="31.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-3.000" y1="55.000" x2="33.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-3.000" y1="49.000" x2="33.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-1.800" y1="55.000" x2="34.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-1.800" y1="49.000" x2="34.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-0.600" y1="55.000" x2="35.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="-0.600" y1="49.000" x2="35.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="0.600" y1="55.000" x2="36.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="0.600" y1="49.000" x2="36.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="1.800" y1="55.000" x2="37.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="1.800" y1="49.000" x2="37.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="3.000" y1="55.000" x2="39.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="3.000" y1="49.000" x2="39.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="4.200" y1="55.000" x2="40.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="4.200" y1="49.000" x2="40.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="5.400" y1="55.000" x2="41.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="5.400" y1="49.000" x2="41.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="6.600" y1="55.000" x2="42.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="6.600" y1="49.000" x2="42.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="7.800" y1="55.000" x2="43.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="7.800" y1="49.000" x2="43.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="9.000" y1="55.000" x2="45.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="9.000" y1="49.000" x2="45.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="10.200" y1="55.000" x2="46.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="10.200" y1="49.000" x2="46.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="11.400" y1="55.000" x2="47.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="11.400" y1="49.000" x2="47.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="12.600" y1="55.000" x2="48.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="12.600" y1="49.000" x2="48.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="13.800" y1="55.000" x2="49.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="13.800" y1="49.000" x2="49.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="15.000" y1="55.000" x2="51.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="15.000" y1="49.000" x2="51.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="16.200" y1="55.000" x2="52.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="16.200" y1="49.000" x2="52.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="17.400" y1="55.000" x2="53.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="17.400" y1="49.000" x2="53.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="18.600" y1="55.000" x2="54.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="18.600" y1="49.000" x2="54.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="19.800" y1="55.000" x2="55.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="19.800" y1="49.000" x2="55.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="21.000" y1="55.000" x2="57.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="21.000" y1="49.000" x2="57.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="22.200" y1="55.000" x2="58.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="22.200" y1="49.000" x2="58.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="23.400" y1="55.000" x2="59.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="23.400" y1="49.000" x2="59.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="24.600" y1="55.000" x2="60.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="24.600" y1="49.000" x2="60.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="25.800" y1="55.000" x2="61.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="25.800" y1="49.000" x2="61.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="27.000" y1="55.000" x2="63.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="27.000" y1="49.000" x2="63.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="28.200" y1="55.000" x2="64.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="28.200" y1="49.000" x2="64.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="29.400" y1="55.000" x2="65.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="29.400" y1="49.000" x2="65.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="30.600" y1="55.000" x2="66.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="30.600" y1="49.000" x2="66.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="31.800" y1="55.000" x2="67.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="31.800" y1="49.000" x2="67.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="33.000" y1="55.000" x2="69.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="33.000" y1="49.000" x2="69.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="34.200" y1="55.000" x2="70.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="34.200" y1="49.000" x2="70.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="35.400" y1="55.000" x2="71.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="35.400" y1="49.000" x2="71.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="36.600" y1="55.000" x2="72.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="36.600" y1="49.000" x2="72.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="37.800" y1="55.000" x2="73.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="37.800" y1="49.000" x2="73.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="39.000" y1="55.000" x2="75.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="39.000" y1="49.000" x2="75.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="40.200" y1="55.000" x2="76.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="40.200" y1="49.000" x2="76.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="41.400" y1="55.000" x2="77.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="41.400" y1="49.000" x2="77.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="42.600" y1="55.000" x2="78.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="42.600" y1="49.000" x2="78.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="43.800" y1="55.000" x2="79.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="43.800" y1="49.000" x2="79.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="45.000" y1="55.000" x2="81.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="45.000" y1="49.000" x2="81.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="46.200" y1="55.000" x2="82.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="46.200" y1="49.000" x2="82.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="47.400" y1="55.000" x2="83.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="47.400" y1="49.000" x2="83.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="48.600" y1="55.000" x2="84.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="48.600" y1="49.000" x2="84.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="49.800" y1="55.000" x2="85.800" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="49.800" y1="49.000" x2="85.800" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="51.000" y1="55.000" x2="87.000" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="51.000" y1="49.000" x2="87.000" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="52.200" y1="55.000" x2="88.200" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="52.200" y1="49.000" x2="88.200" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="53.400" y1="55.000" x2="89.400" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="53.400" y1="49.000" x2="89.400" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="54.600" y1="55.000" x2="90.600" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="54.600" y1="49.000" x2="90.600" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+</g>
+<text x="24.000" y="50.200" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#a00" text-anchor="middle" font-weight="bold">OVERFLOW ZONE A</text>
+<text x="24.000" y="51.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#a00" text-anchor="middle" font-weight="normal">36 STANDING (3 × 12)</text>
+<text x="24.000" y="54.000" font-family="Helvetica, Arial, sans-serif" font-size="0.7" fill="#a00" text-anchor="middle" font-weight="normal">MORNING PRAYER ONLY — DO NOT ENTER SANCTUARY</text>
+<rect x="83.250" y="49.000" width="18.000" height="6.000" stroke="#a00" stroke-width="0.35" fill="#fff5f0" stroke-dasharray="0.6,0.4" />
+<clipPath id="clip_83211989"><rect x="83.250" y="49.000" width="18.000" height="6.000" /></clipPath><g clip-path="url(#clip_83211989)">
+<line x1="42.450" y1="55.000" x2="78.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="42.450" y1="49.000" x2="78.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="43.650" y1="55.000" x2="79.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="43.650" y1="49.000" x2="79.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="44.850" y1="55.000" x2="80.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="44.850" y1="49.000" x2="80.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="46.050" y1="55.000" x2="82.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="46.050" y1="49.000" x2="82.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="47.250" y1="55.000" x2="83.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="47.250" y1="49.000" x2="83.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="48.450" y1="55.000" x2="84.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="48.450" y1="49.000" x2="84.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="49.650" y1="55.000" x2="85.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="49.650" y1="49.000" x2="85.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="50.850" y1="55.000" x2="86.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="50.850" y1="49.000" x2="86.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="52.050" y1="55.000" x2="88.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="52.050" y1="49.000" x2="88.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="53.250" y1="55.000" x2="89.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="53.250" y1="49.000" x2="89.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="54.450" y1="55.000" x2="90.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="54.450" y1="49.000" x2="90.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="55.650" y1="55.000" x2="91.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="55.650" y1="49.000" x2="91.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="56.850" y1="55.000" x2="92.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="56.850" y1="49.000" x2="92.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="58.050" y1="55.000" x2="94.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="58.050" y1="49.000" x2="94.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="59.250" y1="55.000" x2="95.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="59.250" y1="49.000" x2="95.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="60.450" y1="55.000" x2="96.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="60.450" y1="49.000" x2="96.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="61.650" y1="55.000" x2="97.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="61.650" y1="49.000" x2="97.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="62.850" y1="55.000" x2="98.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="62.850" y1="49.000" x2="98.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="64.050" y1="55.000" x2="100.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="64.050" y1="49.000" x2="100.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="65.250" y1="55.000" x2="101.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="65.250" y1="49.000" x2="101.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="66.450" y1="55.000" x2="102.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="66.450" y1="49.000" x2="102.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="67.650" y1="55.000" x2="103.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="67.650" y1="49.000" x2="103.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="68.850" y1="55.000" x2="104.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="68.850" y1="49.000" x2="104.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="70.050" y1="55.000" x2="106.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="70.050" y1="49.000" x2="106.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="71.250" y1="55.000" x2="107.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="71.250" y1="49.000" x2="107.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="72.450" y1="55.000" x2="108.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="72.450" y1="49.000" x2="108.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="73.650" y1="55.000" x2="109.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="73.650" y1="49.000" x2="109.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="74.850" y1="55.000" x2="110.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="74.850" y1="49.000" x2="110.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="76.050" y1="55.000" x2="112.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="76.050" y1="49.000" x2="112.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="77.250" y1="55.000" x2="113.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="77.250" y1="49.000" x2="113.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="78.450" y1="55.000" x2="114.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="78.450" y1="49.000" x2="114.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="79.650" y1="55.000" x2="115.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="79.650" y1="49.000" x2="115.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="80.850" y1="55.000" x2="116.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="80.850" y1="49.000" x2="116.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="82.050" y1="55.000" x2="118.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="82.050" y1="49.000" x2="118.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="83.250" y1="55.000" x2="119.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="83.250" y1="49.000" x2="119.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="84.450" y1="55.000" x2="120.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="84.450" y1="49.000" x2="120.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="85.650" y1="55.000" x2="121.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="85.650" y1="49.000" x2="121.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="86.850" y1="55.000" x2="122.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="86.850" y1="49.000" x2="122.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="88.050" y1="55.000" x2="124.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="88.050" y1="49.000" x2="124.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="89.250" y1="55.000" x2="125.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="89.250" y1="49.000" x2="125.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="90.450" y1="55.000" x2="126.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="90.450" y1="49.000" x2="126.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="91.650" y1="55.000" x2="127.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="91.650" y1="49.000" x2="127.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="92.850" y1="55.000" x2="128.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="92.850" y1="49.000" x2="128.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="94.050" y1="55.000" x2="130.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="94.050" y1="49.000" x2="130.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="95.250" y1="55.000" x2="131.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="95.250" y1="49.000" x2="131.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="96.450" y1="55.000" x2="132.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="96.450" y1="49.000" x2="132.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="97.650" y1="55.000" x2="133.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="97.650" y1="49.000" x2="133.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="98.850" y1="55.000" x2="134.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="98.850" y1="49.000" x2="134.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="100.050" y1="55.000" x2="136.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="100.050" y1="49.000" x2="136.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="101.250" y1="55.000" x2="137.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="101.250" y1="49.000" x2="137.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="102.450" y1="55.000" x2="138.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="102.450" y1="49.000" x2="138.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="103.650" y1="55.000" x2="139.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="103.650" y1="49.000" x2="139.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="104.850" y1="55.000" x2="140.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="104.850" y1="49.000" x2="140.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="106.050" y1="55.000" x2="142.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="106.050" y1="49.000" x2="142.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="107.250" y1="55.000" x2="143.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="107.250" y1="49.000" x2="143.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="108.450" y1="55.000" x2="144.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="108.450" y1="49.000" x2="144.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="109.650" y1="55.000" x2="145.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="109.650" y1="49.000" x2="145.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="110.850" y1="55.000" x2="146.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="110.850" y1="49.000" x2="146.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="112.050" y1="55.000" x2="148.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="112.050" y1="49.000" x2="148.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="113.250" y1="55.000" x2="149.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="113.250" y1="49.000" x2="149.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="114.450" y1="55.000" x2="150.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="114.450" y1="49.000" x2="150.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="115.650" y1="55.000" x2="151.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="115.650" y1="49.000" x2="151.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="116.850" y1="55.000" x2="152.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="116.850" y1="49.000" x2="152.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="118.050" y1="55.000" x2="154.050" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="118.050" y1="49.000" x2="154.050" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="119.250" y1="55.000" x2="155.250" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="119.250" y1="49.000" x2="155.250" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="120.450" y1="55.000" x2="156.450" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="120.450" y1="49.000" x2="156.450" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="121.650" y1="55.000" x2="157.650" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="121.650" y1="49.000" x2="157.650" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="122.850" y1="55.000" x2="158.850" y2="19.000" stroke="#c66" stroke-width="0.08" fill="none" />
+<line x1="122.850" y1="49.000" x2="158.850" y2="85.000" stroke="#c66" stroke-width="0.08" fill="none" />
+</g>
+<text x="92.250" y="50.200" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#a00" text-anchor="middle" font-weight="bold">OVERFLOW ZONE B</text>
+<text x="92.250" y="51.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#a00" text-anchor="middle" font-weight="normal">36 STANDING (3 × 12)</text>
+<text x="92.250" y="54.000" font-family="Helvetica, Arial, sans-serif" font-size="0.7" fill="#a00" text-anchor="middle" font-weight="normal">MORNING PRAYER ONLY — DO NOT ENTER SANCTUARY</text>
+<rect x="15.000" y="55.000" width="13.750" height="98.000" stroke="#bbb" stroke-width="0.18" fill="#fafafa" />
+<rect x="101.250" y="55.000" width="13.750" height="98.000" stroke="#bbb" stroke-width="0.18" fill="#fafafa" />
+<text x="21.875" y="104.000" font-family="Helvetica, Arial, sans-serif" font-size="0.75" fill="#888" text-anchor="middle" font-weight="normal" transform="rotate(-90 21.875 104.000)">SIDE CHAPELS / VESTIBULE  (#11–#14, #7)</text>
+<text x="108.125" y="104.000" font-family="Helvetica, Arial, sans-serif" font-size="0.75" fill="#888" text-anchor="middle" font-weight="normal" transform="rotate(-90 108.125 104.000)">SIDE CHAPELS / VESTIBULE  (#17–#19, #8)</text>
+<line x1="121.000" y1="39.000" x2="121.000" y2="29.000" stroke="#000" stroke-width="0.35" fill="none" />
+<polyline points="119.400,31.500 121.000,29.000 122.600,31.500 121.000,29.000" stroke="#000" stroke-width="0.35" fill="#000" />
+<text x="121.000" y="27.500" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#000" text-anchor="middle" font-weight="bold">N</text>
+<text x="133.000" y="25.000" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000" text-anchor="start" font-weight="bold">CAPACITY SUMMARY</text>
+<rect x="133.000" y="27.500" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="#eee" />
+<text x="133.500" y="29.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold">ZONE</text>
+<text x="155.500" y="29.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold">CONFIG</text>
+<text x="181.500" y="29.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="bold">CAP</text>
+<rect x="133.000" y="30.000" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="31.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Inner pew banks (2)</text>
+<text x="155.500" y="31.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">12 × 23 × 2</text>
+<text x="181.500" y="31.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">552</text>
+<rect x="133.000" y="32.500" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="34.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Outer pew banks (2)</text>
+<text x="155.500" y="34.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">6 × 20 × 2</text>
+<text x="181.500" y="34.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">240</text>
+<rect x="133.000" y="35.000" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="#f6f6f6" />
+<text x="133.500" y="36.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold">Pew seated subtotal</text>
+<text x="155.500" y="36.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold"></text>
+<text x="181.500" y="36.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="bold">792</text>
+<rect x="133.000" y="37.500" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="39.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Overflow Zone A</text>
+<text x="155.500" y="39.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">3 × 12 std</text>
+<text x="181.500" y="39.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">36</text>
+<rect x="133.000" y="40.000" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="41.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Overflow Zone B</text>
+<text x="155.500" y="41.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">3 × 12 std</text>
+<text x="181.500" y="41.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">36</text>
+<rect x="133.000" y="42.500" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="#f6f6f6" />
+<text x="133.500" y="44.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold">Standing subtotal</text>
+<text x="155.500" y="44.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold"></text>
+<text x="181.500" y="44.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="bold">72</text>
+<rect x="133.000" y="45.000" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="#f6f6f6" />
+<text x="133.500" y="46.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold">TOTAL OCCUPANCY</text>
+<text x="155.500" y="46.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="bold"></text>
+<text x="181.500" y="46.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="bold">864</text>
+<rect x="133.000" y="47.500" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="49.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Stated goal</text>
+<text x="155.500" y="49.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal"></text>
+<text x="181.500" y="49.200" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">860</text>
+<rect x="133.000" y="50.000" width="49.000" height="2.500" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="133.500" y="51.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal">Margin</text>
+<text x="155.500" y="51.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal"></text>
+<text x="181.500" y="51.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">+4</text>
+<text x="133.000" y="56.500" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">GENERAL NOTES</text>
+<text x="133.000" y="58.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">1. CONFIG SCOPE. Authorized for morning prayer only;</text>
+<text x="133.000" y="60.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   NOT authorized for Mass. For Mass revert to standard</text>
+<text x="133.000" y="61.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   layout (792 seated, no overflow).</text>
+<text x="133.000" y="62.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">2. OVERFLOW. Zones A/B restricted to short-duration</text>
+<text x="133.000" y="64.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   supervised standing. Min adult ratio 1:30 per zone.</text>
+<text x="133.000" y="65.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Standees remain outside sanctuary — no occupancy of</text>
+<text x="133.000" y="67.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   steps, predella, altar surround, or tabernacle precinct.</text>
+<text x="133.000" y="68.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">3. CENTER AISLE. Primary egress; remain clear at all times.</text>
+<text x="133.000" y="69.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">4. ORGAN PLATFORM / CHOIR LOFT. Not used in this config.</text>
+<text x="133.000" y="71.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">5. EGRESS. 864 occ × 0.2"/occ = 172.8" req'd = 14'-5".</text>
+<text x="133.000" y="72.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Verify narthex + side-chapel exit widths with AHJ.</text>
+<text x="133.000" y="74.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">6. POSTED CAPACITY. Post in narthex per IBC §1004.3</text>
+<text x="133.000" y="75.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   after AHJ review.</text>
+<text x="133.000" y="76.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">7. LITURGICAL REVIEW. Chaplain + Archdiocese of Detroit</text>
+<text x="133.000" y="78.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Office of Christian Worship non-objection prior to use.</text>
+<text x="133.000" y="79.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal"></text>
+<text x="133.000" y="81.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">CODE REFS:  Use Group A-3 (IBC 2021).</text>
+<text x="133.000" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">Standing density §1004.5 — 5 sq ft/person nominal;</text>
+<text x="133.000" y="83.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">provided 108 sq ft per zone (3 sq ft/standee).</text>
+<text x="133.000" y="85.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">FLAG: AHJ acceptance required for reduced density;</text>
+<text x="133.000" y="86.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">otherwise reduce per-zone capacity to 21 (108÷5).</text>
+<rect x="216.000" y="168.000" width="70.000" height="22.000" stroke="#000" stroke-width="0.35" fill="none" />
+<line x1="216.000" y1="174.000" x2="286.000" y2="174.000" stroke="#000" stroke-width="0.18" fill="none" />
+<line x1="216.000" y1="180.000" x2="286.000" y2="180.000" stroke="#000" stroke-width="0.18" fill="none" />
+<line x1="216.000" y1="185.000" x2="286.000" y2="185.000" stroke="#000" stroke-width="0.18" fill="none" />
+<line x1="254.500" y1="190.000" x2="254.500" y2="180.000" stroke="#000" stroke-width="0.18" fill="none" />
+<text x="217.200" y="170.000" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000" text-anchor="start" font-weight="bold">ORCHARD LAKE ST. MARY'S PREPARATORY</text>
+<text x="217.200" y="172.000" font-family="Helvetica, Arial, sans-serif" font-size="1.2" fill="#000" text-anchor="start" font-weight="normal">Shrine Chapel of Our Lady of Orchard Lake</text>
+<text x="217.200" y="173.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="start" font-weight="normal">3535 Indian Trail, Orchard Lake Village, MI 48324</text>
+<text x="217.200" y="176.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">SHEET A-4.1  —  Maximum Assembly Layout, Option A</text>
+<text x="217.200" y="178.000" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#000" text-anchor="start" font-weight="normal">864 Total Occupancy (792 seated + 72 standing)</text>
+<text x="217.200" y="179.200" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">Ref: A-4 (W. J. Rozycki AIA, 8-21-1961, Job 58042)</text>
+<text x="217.200" y="181.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">DRAWN:  __________</text>
+<text x="217.200" y="183.000" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">DATE:   __________</text>
+<text x="217.200" y="184.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">SCALE:  1/8" = 1'-0"  |  ARCH D</text>
+<text x="255.500" y="181.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">OWNER:  Todd Covert, CFO / Interim Pres.</text>
+<text x="255.500" y="183.000" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">LITURGICAL:  OLSM Chaplain</text>
+<text x="255.500" y="184.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">AHJ:  West Bloomfield Twp. FM /</text>
+<text x="255.500" y="185.800" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">      Oakland Co. Building Dept.</text>
+<text x="217.200" y="186.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">REVISIONS:  1 ___  2 ___  3 ___  4 ___  5 ___</text>
+<text x="217.200" y="188.500" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#a00" text-anchor="start" font-weight="bold">WORKING DRAFT — NOT FOR CONSTRUCTION — UNSEALED</text>
+<text x="144.000" y="4.000" font-family="Helvetica, Arial, sans-serif" font-size="2.6" fill="#000" text-anchor="middle" font-weight="bold">A-4.1 — MAXIMUM ASSEMBLY LAYOUT, OPTION A</text>
+<text x="144.000" y="7.000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#444" text-anchor="middle" font-weight="normal">Shrine Chapel of Our Lady of Orchard Lake — Morning Prayer Configuration — 864 Occupancy</text>
+</svg>
