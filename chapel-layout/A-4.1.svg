@@ -12,96 +12,98 @@
 <text x="65.000" y="163.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="middle" font-weight="bold">NARTHEX  #1  EL 100'-0"</text>
 <text x="65.000" y="29.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="middle" font-weight="bold">SANCTUARY  #6  EL 103'-0"</text>
 <text x="17.000" y="149.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">NAVE  #5  EL 102'-0"</text>
-<rect x="42.500" y="55.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="57.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="60.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="63.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="66.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="68.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="71.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="74.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="77.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="79.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="82.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="85.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="88.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="90.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="93.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="96.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="99.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="101.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="104.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="107.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="110.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="112.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="42.500" y="115.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<text x="52.250" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 52.250 86.625)">23 pews × 12 = 276</text>
-<rect x="68.000" y="55.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="57.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="60.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="63.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="66.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="68.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="71.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="74.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="77.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="79.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="82.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="85.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="88.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="90.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="93.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="96.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="99.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="101.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="104.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="107.250" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="110.000" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="112.750" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="68.000" y="115.500" width="19.500" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<text x="77.750" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 77.750 86.625)">23 pews × 12 = 276</text>
-<rect x="28.750" y="55.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="57.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="60.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="63.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="66.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="68.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="71.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="74.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="77.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="79.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="82.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="85.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="88.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="90.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="93.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="96.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="99.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="101.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="104.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="28.750" y="107.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<text x="33.625" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 33.625 82.500)">20 pews × 6 = 120</text>
-<rect x="91.500" y="55.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="57.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="60.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="63.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="66.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="68.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="71.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="74.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="77.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="79.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="82.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="85.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="88.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="90.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="93.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="96.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="99.000" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="101.750" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="104.500" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<rect x="91.500" y="107.250" width="9.750" height="1.500" stroke="#000" stroke-width="0.35" fill="#f4f1ea" />
-<text x="96.375" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 96.375 82.500)">20 pews × 6 = 120</text>
+<path d="M 42.527,54.038 A 263.000,263.000 0 0 1 62.000,54.983 L 61.983,56.483 A 264.500,264.500 0 0 0 42.399,55.533 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 42.292,56.778 A 265.750,265.750 0 0 1 61.969,57.733 L 61.952,59.233 A 267.250,267.250 0 0 0 42.164,58.273 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 42.057,59.518 A 268.500,268.500 0 0 1 61.937,60.483 L 61.920,61.982 A 270.000,270.000 0 0 0 41.929,61.013 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 41.822,62.258 A 271.250,271.250 0 0 1 61.906,63.232 L 61.889,64.732 A 272.750,272.750 0 0 0 41.694,63.752 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 41.588,64.998 A 274.000,274.000 0 0 1 61.875,65.982 L 61.857,67.482 A 275.500,275.500 0 0 0 41.459,66.492 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 41.353,67.738 A 276.750,276.750 0 0 1 61.843,68.732 L 61.826,70.232 A 278.250,278.250 0 0 0 41.224,69.232 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 41.118,70.478 A 279.500,279.500 0 0 1 61.812,71.482 L 61.795,72.982 A 281.000,281.000 0 0 0 40.989,71.972 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 40.883,73.218 A 282.250,282.250 0 0 1 61.780,74.232 L 61.763,75.732 A 283.750,283.750 0 0 0 40.754,74.712 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 40.648,75.958 A 285.000,285.000 0 0 1 61.749,76.981 L 61.732,78.481 A 286.500,286.500 0 0 0 40.519,77.452 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 40.413,78.698 A 287.750,287.750 0 0 1 61.718,79.731 L 61.701,81.231 A 289.250,289.250 0 0 0 40.284,80.192 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 40.178,81.438 A 290.500,290.500 0 0 1 61.686,82.481 L 61.669,83.981 A 292.000,292.000 0 0 0 40.049,82.932 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 39.943,84.178 A 293.250,293.250 0 0 1 61.655,85.231 L 61.638,86.731 A 294.750,294.750 0 0 0 39.814,85.672 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 39.708,86.917 A 296.000,296.000 0 0 1 61.624,87.981 L 61.607,89.481 A 297.500,297.500 0 0 0 39.580,88.412 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 39.473,89.657 A 298.750,298.750 0 0 1 61.592,90.731 L 61.575,92.230 A 300.250,300.250 0 0 0 39.345,91.152 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 39.238,92.397 A 301.500,301.500 0 0 1 61.561,93.480 L 61.544,94.980 A 303.000,303.000 0 0 0 39.110,93.892 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 39.003,95.137 A 304.250,304.250 0 0 1 61.530,96.230 L 61.512,97.730 A 305.750,305.750 0 0 0 38.875,96.632 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 38.768,97.877 A 307.000,307.000 0 0 1 61.498,98.980 L 61.481,100.480 A 308.500,308.500 0 0 0 38.640,99.372 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 38.533,100.617 A 309.750,309.750 0 0 1 61.467,101.730 L 61.450,103.230 A 311.250,311.250 0 0 0 38.405,102.112 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 38.298,103.357 A 312.500,312.500 0 0 1 61.435,104.480 L 61.418,105.980 A 314.000,314.000 0 0 0 38.170,104.852 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 38.063,106.097 A 315.250,315.250 0 0 1 61.404,107.229 L 61.387,108.729 A 316.750,316.750 0 0 0 37.935,107.592 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 37.828,108.837 A 318.000,318.000 0 0 1 61.373,109.979 L 61.356,111.479 A 319.500,319.500 0 0 0 37.700,110.331 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 37.593,111.577 A 320.750,320.750 0 0 1 61.341,112.729 L 61.324,114.229 A 322.250,322.250 0 0 0 37.465,113.071 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 37.358,114.317 A 323.500,323.500 0 0 1 61.310,115.479 L 61.293,116.979 A 325.000,325.000 0 0 0 37.230,115.811 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<text x="50.722" y="86.279" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-92.77764710567224 50.722 86.279)">23 × 12 = 276</text>
+<path d="M 68.000,54.983 A 263.000,263.000 0 0 1 87.473,54.038 L 87.601,55.533 A 264.500,264.500 0 0 0 68.017,56.483 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.031,57.733 A 265.750,265.750 0 0 1 87.708,56.778 L 87.836,58.273 A 267.250,267.250 0 0 0 68.048,59.233 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.063,60.483 A 268.500,268.500 0 0 1 87.943,59.518 L 88.071,61.013 A 270.000,270.000 0 0 0 68.080,61.982 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.094,63.232 A 271.250,271.250 0 0 1 88.178,62.258 L 88.306,63.752 A 272.750,272.750 0 0 0 68.111,64.732 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.125,65.982 A 274.000,274.000 0 0 1 88.412,64.998 L 88.541,66.492 A 275.500,275.500 0 0 0 68.143,67.482 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.157,68.732 A 276.750,276.750 0 0 1 88.647,67.738 L 88.776,69.232 A 278.250,278.250 0 0 0 68.174,70.232 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.188,71.482 A 279.500,279.500 0 0 1 88.882,70.478 L 89.011,71.972 A 281.000,281.000 0 0 0 68.205,72.982 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.220,74.232 A 282.250,282.250 0 0 1 89.117,73.218 L 89.246,74.712 A 283.750,283.750 0 0 0 68.237,75.732 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.251,76.981 A 285.000,285.000 0 0 1 89.352,75.958 L 89.481,77.452 A 286.500,286.500 0 0 0 68.268,78.481 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.282,79.731 A 287.750,287.750 0 0 1 89.587,78.698 L 89.716,80.192 A 289.250,289.250 0 0 0 68.299,81.231 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.314,82.481 A 290.500,290.500 0 0 1 89.822,81.438 L 89.951,82.932 A 292.000,292.000 0 0 0 68.331,83.981 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.345,85.231 A 293.250,293.250 0 0 1 90.057,84.178 L 90.186,85.672 A 294.750,294.750 0 0 0 68.362,86.731 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.376,87.981 A 296.000,296.000 0 0 1 90.292,86.917 L 90.420,88.412 A 297.500,297.500 0 0 0 68.393,89.481 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.408,90.731 A 298.750,298.750 0 0 1 90.527,89.657 L 90.655,91.152 A 300.250,300.250 0 0 0 68.425,92.230 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.439,93.480 A 301.500,301.500 0 0 1 90.762,92.397 L 90.890,93.892 A 303.000,303.000 0 0 0 68.456,94.980 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.470,96.230 A 304.250,304.250 0 0 1 90.997,95.137 L 91.125,96.632 A 305.750,305.750 0 0 0 68.488,97.730 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.502,98.980 A 307.000,307.000 0 0 1 91.232,97.877 L 91.360,99.372 A 308.500,308.500 0 0 0 68.519,100.480 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.533,101.730 A 309.750,309.750 0 0 1 91.467,100.617 L 91.595,102.112 A 311.250,311.250 0 0 0 68.550,103.230 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.565,104.480 A 312.500,312.500 0 0 1 91.702,103.357 L 91.830,104.852 A 314.000,314.000 0 0 0 68.582,105.980 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.596,107.229 A 315.250,315.250 0 0 1 91.937,106.097 L 92.065,107.592 A 316.750,316.750 0 0 0 68.613,108.729 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.627,109.979 A 318.000,318.000 0 0 1 92.172,108.837 L 92.300,110.331 A 319.500,319.500 0 0 0 68.644,111.479 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.659,112.729 A 320.750,320.750 0 0 1 92.407,111.577 L 92.535,113.071 A 322.250,322.250 0 0 0 68.676,114.229 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 68.690,115.479 A 323.500,323.500 0 0 1 92.642,114.317 L 92.770,115.811 A 325.000,325.000 0 0 0 68.707,116.979 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<text x="79.278" y="86.279" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-87.22235289432776 79.278 86.279)">23 × 12 = 276</text>
+<path d="M 28.865,52.506 A 263.000,263.000 0 0 1 38.545,53.666 L 38.394,55.158 A 264.500,264.500 0 0 0 28.659,53.992 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 28.487,55.230 A 265.750,265.750 0 0 1 38.268,56.402 L 38.117,57.894 A 267.250,267.250 0 0 0 28.281,56.715 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 28.109,57.954 A 268.500,268.500 0 0 1 37.992,59.138 L 37.841,60.631 A 270.000,270.000 0 0 0 27.903,59.439 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 27.731,60.677 A 271.250,271.250 0 0 1 37.715,61.874 L 37.564,63.367 A 272.750,272.750 0 0 0 27.525,62.163 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 27.353,63.401 A 274.000,274.000 0 0 1 37.438,64.610 L 37.287,66.103 A 275.500,275.500 0 0 0 27.147,64.887 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 26.975,66.125 A 276.750,276.750 0 0 1 37.162,67.346 L 37.011,68.839 A 278.250,278.250 0 0 0 26.769,67.611 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 26.598,68.849 A 279.500,279.500 0 0 1 36.885,70.082 L 36.734,71.575 A 281.000,281.000 0 0 0 26.392,70.335 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 26.220,71.573 A 282.250,282.250 0 0 1 36.608,72.818 L 36.458,74.311 A 283.750,283.750 0 0 0 26.014,73.059 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 25.842,74.297 A 285.000,285.000 0 0 1 36.332,75.554 L 36.181,77.047 A 286.500,286.500 0 0 0 25.636,75.783 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 25.464,77.021 A 287.750,287.750 0 0 1 36.055,78.291 L 35.904,79.783 A 289.250,289.250 0 0 0 25.258,78.507 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 25.086,79.745 A 290.500,290.500 0 0 1 35.779,81.027 L 35.628,82.519 A 292.000,292.000 0 0 0 24.880,81.231 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 24.708,82.469 A 293.250,293.250 0 0 1 35.502,83.763 L 35.351,85.255 A 294.750,294.750 0 0 0 24.502,83.955 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 24.331,85.193 A 296.000,296.000 0 0 1 35.225,86.499 L 35.074,87.991 A 297.500,297.500 0 0 0 24.124,86.679 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 23.953,87.917 A 298.750,298.750 0 0 1 34.949,89.235 L 34.798,90.727 A 300.250,300.250 0 0 0 23.747,89.402 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 23.575,90.641 A 301.500,301.500 0 0 1 34.672,91.971 L 34.521,93.463 A 303.000,303.000 0 0 0 23.369,92.126 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 23.197,93.365 A 304.250,304.250 0 0 1 34.395,94.707 L 34.245,96.199 A 305.750,305.750 0 0 0 22.991,94.850 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 22.819,96.088 A 307.000,307.000 0 0 1 34.119,97.443 L 33.968,98.935 A 308.500,308.500 0 0 0 22.613,97.574 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 22.441,98.812 A 309.750,309.750 0 0 1 33.842,100.179 L 33.691,101.671 A 311.250,311.250 0 0 0 22.235,100.298 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 22.064,101.536 A 312.500,312.500 0 0 1 33.566,102.915 L 33.415,104.407 A 314.000,314.000 0 0 0 21.857,103.022 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 21.686,104.260 A 315.250,315.250 0 0 1 33.289,105.651 L 33.138,107.143 A 316.750,316.750 0 0 0 21.480,105.746 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<text x="30.426" y="80.435" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-96.83519042670326 30.426 80.435)">20 × 6 = 120</text>
+<path d="M 91.455,53.666 A 263.000,263.000 0 0 1 101.135,52.506 L 101.341,53.992 A 264.500,264.500 0 0 0 91.606,55.158 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 91.732,56.402 A 265.750,265.750 0 0 1 101.513,55.230 L 101.719,56.715 A 267.250,267.250 0 0 0 91.883,57.894 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 92.008,59.138 A 268.500,268.500 0 0 1 101.891,57.954 L 102.097,59.439 A 270.000,270.000 0 0 0 92.159,60.631 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 92.285,61.874 A 271.250,271.250 0 0 1 102.269,60.677 L 102.475,62.163 A 272.750,272.750 0 0 0 92.436,63.367 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 92.562,64.610 A 274.000,274.000 0 0 1 102.647,63.401 L 102.853,64.887 A 275.500,275.500 0 0 0 92.713,66.103 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 92.838,67.346 A 276.750,276.750 0 0 1 103.025,66.125 L 103.231,67.611 A 278.250,278.250 0 0 0 92.989,68.839 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 93.115,70.082 A 279.500,279.500 0 0 1 103.402,68.849 L 103.608,70.335 A 281.000,281.000 0 0 0 93.266,71.575 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 93.392,72.818 A 282.250,282.250 0 0 1 103.780,71.573 L 103.986,73.059 A 283.750,283.750 0 0 0 93.542,74.311 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 93.668,75.554 A 285.000,285.000 0 0 1 104.158,74.297 L 104.364,75.783 A 286.500,286.500 0 0 0 93.819,77.047 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 93.945,78.291 A 287.750,287.750 0 0 1 104.536,77.021 L 104.742,78.507 A 289.250,289.250 0 0 0 94.096,79.783 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 94.221,81.027 A 290.500,290.500 0 0 1 104.914,79.745 L 105.120,81.231 A 292.000,292.000 0 0 0 94.372,82.519 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 94.498,83.763 A 293.250,293.250 0 0 1 105.292,82.469 L 105.498,83.955 A 294.750,294.750 0 0 0 94.649,85.255 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 94.775,86.499 A 296.000,296.000 0 0 1 105.669,85.193 L 105.876,86.679 A 297.500,297.500 0 0 0 94.926,87.991 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 95.051,89.235 A 298.750,298.750 0 0 1 106.047,87.917 L 106.253,89.402 A 300.250,300.250 0 0 0 95.202,90.727 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 95.328,91.971 A 301.500,301.500 0 0 1 106.425,90.641 L 106.631,92.126 A 303.000,303.000 0 0 0 95.479,93.463 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 95.605,94.707 A 304.250,304.250 0 0 1 106.803,93.365 L 107.009,94.850 A 305.750,305.750 0 0 0 95.755,96.199 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 95.881,97.443 A 307.000,307.000 0 0 1 107.181,96.088 L 107.387,97.574 A 308.500,308.500 0 0 0 96.032,98.935 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 96.158,100.179 A 309.750,309.750 0 0 1 107.559,98.812 L 107.765,100.298 A 311.250,311.250 0 0 0 96.309,101.671 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 96.434,102.915 A 312.500,312.500 0 0 1 107.936,101.536 L 108.143,103.022 A 314.000,314.000 0 0 0 96.585,104.407 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<path d="M 96.711,105.651 A 315.250,315.250 0 0 1 108.314,104.260 L 108.520,105.746 A 316.750,316.750 0 0 0 96.862,107.143 Z" stroke="#000" stroke-width="0.35" fill="#f4f1ea"/>
+<text x="99.574" y="80.435" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-83.16480957329674 99.574 80.435)">20 × 6 = 120</text>
+<text x="65.000" y="19.000" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#555" text-anchor="middle" font-weight="normal">↑  CONCENTRIC RADII TO VIRTUAL APEX  ↑</text>
+<text x="65.000" y="20.500" font-family="Helvetica, Arial, sans-serif" font-size="0.75" fill="#555" text-anchor="middle" font-weight="normal">Apex on axis, 235'-0" N of north wall  (per Sauder takeoff)</text>
 <text x="65.000" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#a00" text-anchor="middle" font-weight="bold" transform="rotate(-90 65.000 86.625)">CENTER AISLE 6'-0" — EGRESS / DO NOT OCCUPY</text>
 <text x="40.500" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.8" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 40.500 86.625)">AISLE 4'-0"</text>
 <text x="89.500" y="86.625" font-family="Helvetica, Arial, sans-serif" font-size="0.8" fill="#444" text-anchor="middle" font-weight="normal" transform="rotate(-90 89.500 86.625)">AISLE 4'-0"</text>
@@ -440,27 +442,33 @@
 <text x="155.500" y="51.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="start" font-weight="normal"></text>
 <text x="181.500" y="51.700" font-family="Helvetica, Arial, sans-serif" font-size="0.95" fill="#000" text-anchor="end" font-weight="normal">+4</text>
 <text x="133.000" y="56.500" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">GENERAL NOTES</text>
-<text x="133.000" y="58.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">1. CONFIG SCOPE. Authorized for morning prayer only;</text>
-<text x="133.000" y="60.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   NOT authorized for Mass. For Mass revert to standard</text>
-<text x="133.000" y="61.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   layout (792 seated, no overflow).</text>
-<text x="133.000" y="62.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">2. OVERFLOW. Zones A/B restricted to short-duration</text>
-<text x="133.000" y="64.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   supervised standing. Min adult ratio 1:30 per zone.</text>
-<text x="133.000" y="65.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Standees remain outside sanctuary — no occupancy of</text>
-<text x="133.000" y="67.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   steps, predella, altar surround, or tabernacle precinct.</text>
-<text x="133.000" y="68.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">3. CENTER AISLE. Primary egress; remain clear at all times.</text>
-<text x="133.000" y="69.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">4. ORGAN PLATFORM / CHOIR LOFT. Not used in this config.</text>
-<text x="133.000" y="71.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">5. EGRESS. 864 occ × 0.2"/occ = 172.8" req'd = 14'-5".</text>
-<text x="133.000" y="72.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Verify narthex + side-chapel exit widths with AHJ.</text>
-<text x="133.000" y="74.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">6. POSTED CAPACITY. Post in narthex per IBC §1004.3</text>
-<text x="133.000" y="75.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   after AHJ review.</text>
-<text x="133.000" y="76.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">7. LITURGICAL REVIEW. Chaplain + Archdiocese of Detroit</text>
-<text x="133.000" y="78.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Office of Christian Worship non-objection prior to use.</text>
-<text x="133.000" y="79.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal"></text>
-<text x="133.000" y="81.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">CODE REFS:  Use Group A-3 (IBC 2021).</text>
-<text x="133.000" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">Standing density §1004.5 — 5 sq ft/person nominal;</text>
-<text x="133.000" y="83.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">provided 108 sq ft per zone (3 sq ft/standee).</text>
-<text x="133.000" y="85.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">FLAG: AHJ acceptance required for reduced density;</text>
-<text x="133.000" y="86.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">otherwise reduce per-zone capacity to 21 (108÷5).</text>
+<text x="133.000" y="58.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">1. PEW PRODUCT. Sauder Worship Seating Radiance Curved</text>
+<text x="133.000" y="60.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Pew, Model 4192 (All-Wood). Vendor: Sauder, Archbold</text>
+<text x="133.000" y="61.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   OH, 800.537.1530. Concentric radii about virtual apex</text>
+<text x="133.000" y="62.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   on chapel axis 235'-0" N of north wall.</text>
+<text x="133.000" y="64.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Final apex, per-arc seat counts, and custom radii to</text>
+<text x="133.000" y="65.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   be set by Sauder takeoff prior to fabrication.</text>
+<text x="133.000" y="67.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">2. CONFIG SCOPE. Authorized for morning prayer only;</text>
+<text x="133.000" y="68.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   NOT authorized for Mass. For Mass revert to standard</text>
+<text x="133.000" y="69.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   layout (792 seated, no overflow).</text>
+<text x="133.000" y="71.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">3. OVERFLOW. Zones A/B restricted to short-duration</text>
+<text x="133.000" y="72.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   supervised standing. Min adult ratio 1:30 per zone.</text>
+<text x="133.000" y="74.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Standees remain outside sanctuary — no occupancy of</text>
+<text x="133.000" y="75.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   steps, predella, altar surround, or tabernacle.</text>
+<text x="133.000" y="76.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">4. CENTER AISLE. Primary egress; remain clear at all times.</text>
+<text x="133.000" y="78.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">5. ORGAN PLATFORM / CHOIR LOFT. Not used in this config.</text>
+<text x="133.000" y="79.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">6. EGRESS. 864 occ × 0.2"/occ = 172.8" req'd = 14'-5".</text>
+<text x="133.000" y="81.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Verify narthex + side-chapel exit widths with AHJ.</text>
+<text x="133.000" y="82.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">7. POSTED CAPACITY. Post in narthex per IBC §1004.3</text>
+<text x="133.000" y="83.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   after AHJ review.</text>
+<text x="133.000" y="85.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">8. LITURGICAL REVIEW. Chaplain + Archdiocese of Detroit</text>
+<text x="133.000" y="86.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">   Office of Christian Worship non-objection prior to use.</text>
+<text x="133.000" y="88.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal"></text>
+<text x="133.000" y="89.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">CODE REFS:  Use Group A-3 (IBC 2021).</text>
+<text x="133.000" y="90.900" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">Standing density §1004.5 — 5 sq ft/person nominal;</text>
+<text x="133.000" y="92.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">provided 108 sq ft per zone (3 sq ft/standee).</text>
+<text x="133.000" y="93.700" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">FLAG: AHJ acceptance required for reduced density;</text>
+<text x="133.000" y="95.100" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">otherwise reduce per-zone capacity to 21 (108÷5).</text>
 <rect x="216.000" y="168.000" width="70.000" height="22.000" stroke="#000" stroke-width="0.35" fill="none" />
 <line x1="216.000" y1="174.000" x2="286.000" y2="174.000" stroke="#000" stroke-width="0.18" fill="none" />
 <line x1="216.000" y1="180.000" x2="286.000" y2="180.000" stroke="#000" stroke-width="0.18" fill="none" />
@@ -471,7 +479,8 @@
 <text x="217.200" y="173.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#444" text-anchor="start" font-weight="normal">3535 Indian Trail, Orchard Lake Village, MI 48324</text>
 <text x="217.200" y="176.000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000" text-anchor="start" font-weight="bold">SHEET A-4.1  —  Maximum Assembly Layout, Option A</text>
 <text x="217.200" y="178.000" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#000" text-anchor="start" font-weight="normal">864 Total Occupancy (792 seated + 72 standing)</text>
-<text x="217.200" y="179.200" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">Ref: A-4 (W. J. Rozycki AIA, 8-21-1961, Job 58042)</text>
+<text x="217.200" y="179.200" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">Pews: Sauder Radiance 4192 (All-Wood) — longitudinal-curved</text>
+<text x="217.200" y="180.300" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">Ref: A-4 (W. J. Rozycki AIA, 8-21-1961, Job 58042)</text>
 <text x="217.200" y="181.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">DRAWN:  __________</text>
 <text x="217.200" y="183.000" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">DATE:   __________</text>
 <text x="217.200" y="184.500" font-family="Helvetica, Arial, sans-serif" font-size="0.9" fill="#000" text-anchor="start" font-weight="normal">SCALE:  1/8" = 1'-0"  |  ARCH D</text>
@@ -479,7 +488,7 @@
 <text x="255.500" y="183.000" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">LITURGICAL:  OLSM Chaplain</text>
 <text x="255.500" y="184.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">AHJ:  West Bloomfield Twp. FM /</text>
 <text x="255.500" y="185.800" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#000" text-anchor="start" font-weight="normal">      Oakland Co. Building Dept.</text>
-<text x="217.200" y="186.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">REVISIONS:  1 ___  2 ___  3 ___  4 ___  5 ___</text>
+<text x="217.200" y="186.500" font-family="Helvetica, Arial, sans-serif" font-size="0.85" fill="#444" text-anchor="start" font-weight="normal">REV 1: Radiance Curved Pews (Sauder 4192) — OLSM 5/13/2026</text>
 <text x="217.200" y="188.500" font-family="Helvetica, Arial, sans-serif" font-size="1.0" fill="#a00" text-anchor="start" font-weight="bold">WORKING DRAFT — NOT FOR CONSTRUCTION — UNSEALED</text>
 <text x="144.000" y="4.000" font-family="Helvetica, Arial, sans-serif" font-size="2.6" fill="#000" text-anchor="middle" font-weight="bold">A-4.1 — MAXIMUM ASSEMBLY LAYOUT, OPTION A</text>
 <text x="144.000" y="7.000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#444" text-anchor="middle" font-weight="normal">Shrine Chapel of Our Lady of Orchard Lake — Morning Prayer Configuration — 864 Occupancy</text>

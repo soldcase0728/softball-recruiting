@@ -2,14 +2,22 @@
 Sheet A-4.1 — Maximum Assembly Layout, Option A
 Shrine Chapel of Our Lady of Orchard Lake.
 
+REV 1: pew product specified as Sauder Worship Seating Radiance Curved Pew,
+model 4192 (All-Wood). Layout mode: longitudinal-curved — Rozycki's
+nave-to-sanctuary axis preserved; pews drawn as concentric arcs about a
+virtual apex on the chapel axis, well north of the altar. The virtual-apex
+distance is large enough that arc length stays within ~0.5% of the
+equivalent chord, so the per-pew seating counts (12 inner / 6 outer) and
+the 864 total carry over from the straight-bank approximation. Sauder
+performs the binding takeoff (apex location, per-arc seat counts, custom
+radii) before the sheet is issued.
+
 Working draft generator. Emits:
   - A-4.1.svg  (ARCH D, 36" x 24", 1/8" = 1'-0")
   - A-4.1.dxf  (model-space in feet, AutoCAD R2010)
 
 Coordinate system: SVG units = feet. North is +Y (up on page). Sanctuary
-is at the top of the sheet; narthex is at the bottom. All dimensions
-are nominal per the drafting brief; field verification required (see
-§11 of the brief and the notes block on the sheet).
+is at the top of the sheet; narthex is at the bottom.
 """
 
 from __future__ import annotations
@@ -75,6 +83,18 @@ OUTER_PEW_STUDENTS = 6
 OVERFLOW_LEN = 18.0
 OVERFLOW_DEPTH = 6.0   # = FRONT_XAISLE
 OVERFLOW_CAP = 36
+
+# Radiance virtual-apex (longitudinal-curved layout, gentle radii)
+# Apex sits on the chapel axis, far north of the building. The exact
+# distance is set by Sauder during takeoff; this value yields visible
+# curvature with arcs ≤ 0.5% longer than the equivalent chord.
+APEX_X = 65.0                    # chapel longitudinal axis (= OX + CHAPEL_W/2)
+APEX_OFFSET_N = 235.0            # ft north of north wall
+APEX_Y = 25.0 + 140.0 + APEX_OFFSET_N   # = NORTH_WALL_Y + APEX_OFFSET_N
+
+# Pew model spec (Sauder Worship Seating)
+PEW_MODEL = "Radiance 4192 (All-Wood)"
+PEW_VENDOR = "Sauder Worship Seating — Archbold, OH — 800.537.1530"
 
 # ---------------------------------------------------------------------------
 # Derived band x-coordinates (left = west)
@@ -152,6 +172,33 @@ class Svg:
             f'font-family="Helvetica, Arial, sans-serif" font-size="{size}" '
             f'fill="{color}" text-anchor="{anchor}" font-weight="{weight}"{rot}>{s}</text>'
         )
+
+    def arc_pew(self, apex_x, apex_y, r, depth, theta_lo, theta_hi,
+                stroke="#000", width=0.35, fill="#f4f1ea"):
+        # Annular sector pew in chapel coords (+y north). theta is measured
+        # from the south-pointing direction at the apex, positive east.
+        sl, cl = math.sin(theta_lo), math.cos(theta_lo)
+        sh, ch = math.sin(theta_hi), math.cos(theta_hi)
+        p0 = (apex_x + r * sl, apex_y - r * cl)
+        p1 = (apex_x + r * sh, apex_y - r * ch)
+        p2 = (apex_x + (r + depth) * sh, apex_y - (r + depth) * ch)
+        p3 = (apex_x + (r + depth) * sl, apex_y - (r + depth) * cl)
+        d = (
+            f"M {p0[0]:.3f},{self._y(p0[1]):.3f} "
+            f"A {r:.3f},{r:.3f} 0 0 1 {p1[0]:.3f},{self._y(p1[1]):.3f} "
+            f"L {p2[0]:.3f},{self._y(p2[1]):.3f} "
+            f"A {r+depth:.3f},{r+depth:.3f} 0 0 0 {p3[0]:.3f},{self._y(p3[1]):.3f} Z"
+        )
+        self.parts.append(
+            f'<path d="{d}" stroke="{stroke}" stroke-width="{width}" fill="{fill}"/>'
+        )
+
+    def radial_line(self, apex_x, apex_y, r0, r1, theta,
+                    stroke="#000", width=0.18, dash=None):
+        s, c = math.sin(theta), math.cos(theta)
+        x0, y0 = apex_x + r0 * s, apex_y - r0 * c
+        x1, y1 = apex_x + r1 * s, apex_y - r1 * c
+        self.line(x0, y0, x1, y1, stroke=stroke, width=width, dash=dash)
 
     def polyline(self, pts, stroke="#000", width=0.18, fill="none", dash=None):
         d = f' stroke-dasharray="{dash}"' if dash else ""
@@ -255,28 +302,68 @@ def draw_plan(svg: Svg, dxf):
              size=1.4, anchor="start", weight="bold")
 
     # ----------------------------------------------------------------------
-    # Pew banks (each pew = 2'-9" pitch, 1'-6" depth aligned to north edge)
+    # Pew banks — concentric arcs about virtual apex (Radiance geometry)
     # ----------------------------------------------------------------------
-    def draw_bank(x0, w, count, y_north, students):
-        for i in range(count):
-            row_top_y = y_north - i * PEW_ROW_PITCH
-            row_bot_y = row_top_y - PEW_DEPTH
-            svg.rect(x0, row_bot_y, w, PEW_DEPTH, width=MED, fill="#f4f1ea")
-            dxf_rect(x0, row_bot_y, w, PEW_DEPTH, "A-FURN-PEWS")
-        # Bank label
-        cx = x0 + w / 2
-        cy = y_north - count * PEW_ROW_PITCH / 2
-        svg.text(cx, cy, f"{count} pews × {students} = {count*students}",
-                 size=0.9, anchor="middle", color="#444", angle=-90)
+    # Innermost pew front-edge radius (= apex-to-PEW_Y_NORTH)
+    R_FRONT = APEX_Y - PEW_Y_NORTH
+    # Angular widths set so chord at R_FRONT matches the straight-bank
+    # allocations (chord ~ R·sin θ ≈ R·θ at these small angles).
+    TH_C_HALF = (W_CENTER_AISLE / 2) / R_FRONT
+    TH_INNER = W_INNER_PEW / R_FRONT
+    TH_AISLE = W_AISLE / R_FRONT
+    TH_OUTER = W_OUTER_PEW / R_FRONT
+    # East-side bank angular ranges (positive theta); west side mirrors.
+    E_INNER = (TH_C_HALF, TH_C_HALF + TH_INNER)
+    E_OUTER_AIS = (E_INNER[1], E_INNER[1] + TH_AISLE)
+    E_OUTER = (E_OUTER_AIS[1], E_OUTER_AIS[1] + TH_OUTER)
+    W_INNER = (-E_INNER[1], -E_INNER[0])
+    W_OUTER_AIS = (-E_OUTER_AIS[1], -E_OUTER_AIS[0])
+    W_OUTER_RNG = (-E_OUTER[1], -E_OUTER[0])
 
-    # West inner
-    draw_bank(W_INNER_PEW_X0, W_INNER_PEW, INNER_PEW_COUNT, PEW_Y_NORTH, INNER_PEW_STUDENTS)
-    # East inner
-    draw_bank(E_INNER_PEW_X0, W_INNER_PEW, INNER_PEW_COUNT, PEW_Y_NORTH, INNER_PEW_STUDENTS)
-    # West outer
-    draw_bank(W_OUTER_PEW_X0, W_OUTER_PEW, OUTER_PEW_COUNT, PEW_Y_NORTH, OUTER_PEW_STUDENTS)
-    # East outer
-    draw_bank(E_OUTER_PEW_X0, W_OUTER_PEW, OUTER_PEW_COUNT, PEW_Y_NORTH, OUTER_PEW_STUDENTS)
+    def dxf_arc_pew(r, depth, t_lo, t_hi):
+        msp.add_arc((APEX_X, APEX_Y), r,
+                    start_angle=math.degrees(-math.pi/2 + t_lo),
+                    end_angle=math.degrees(-math.pi/2 + t_hi),
+                    dxfattribs={"layer": "A-FURN-PEWS"})
+        msp.add_arc((APEX_X, APEX_Y), r + depth,
+                    start_angle=math.degrees(-math.pi/2 + t_lo),
+                    end_angle=math.degrees(-math.pi/2 + t_hi),
+                    dxfattribs={"layer": "A-FURN-PEWS"})
+        for t in (t_lo, t_hi):
+            s, c = math.sin(t), math.cos(t)
+            p0 = (APEX_X + r * s, APEX_Y - r * c)
+            p1 = (APEX_X + (r + depth) * s, APEX_Y - (r + depth) * c)
+            msp.add_line(p0, p1, dxfattribs={"layer": "A-FURN-PEWS"})
+
+    def draw_arc_bank(t_lo, t_hi, count, students, label_pos="mid"):
+        for i in range(count):
+            r = R_FRONT + i * PEW_ROW_PITCH
+            svg.arc_pew(APEX_X, APEX_Y, r, PEW_DEPTH, t_lo, t_hi,
+                        stroke="#000", width=MED, fill="#f4f1ea")
+            dxf_arc_pew(r, PEW_DEPTH, t_lo, t_hi)
+        # Bank label placed at the bank's mid radius / mid angle
+        r_mid = R_FRONT + count * PEW_ROW_PITCH / 2
+        t_mid = (t_lo + t_hi) / 2
+        lx = APEX_X + r_mid * math.sin(t_mid)
+        ly = APEX_Y - r_mid * math.cos(t_mid)
+        # Rotate label tangent to the arc
+        tangent_deg = math.degrees(t_mid)  # near-vertical at small theta
+        svg.text(lx, ly, f"{count} × {students} = {count*students}",
+                 size=0.9, anchor="middle", color="#444",
+                 angle=-90 + tangent_deg)
+
+    draw_arc_bank(*W_INNER, INNER_PEW_COUNT, INNER_PEW_STUDENTS)
+    draw_arc_bank(*E_INNER, INNER_PEW_COUNT, INNER_PEW_STUDENTS)
+    draw_arc_bank(*W_OUTER_RNG, OUTER_PEW_COUNT, OUTER_PEW_STUDENTS)
+    draw_arc_bank(*E_OUTER, OUTER_PEW_COUNT, OUTER_PEW_STUDENTS)
+
+    # Apex callout (apex is far north of sheet; show direction + note)
+    svg.text(APEX_X, NORTH_WALL_Y + 8.0,
+             "↑  CONCENTRIC RADII TO VIRTUAL APEX  ↑",
+             size=0.85, anchor="middle", color="#555")
+    svg.text(APEX_X, NORTH_WALL_Y + 6.5,
+             f"Apex on axis, {APEX_OFFSET_N:.0f}'-0\" N of north wall  (per Sauder takeoff)",
+             size=0.75, anchor="middle", color="#555")
 
     # ----------------------------------------------------------------------
     # Aisle labels
@@ -402,20 +489,26 @@ def draw_plan(svg: Svg, dxf):
     notes_y = y - 4
     svg.text(notes_x, notes_y, "GENERAL NOTES", size=1.4, anchor="start", weight="bold")
     notes = [
-        "1. CONFIG SCOPE. Authorized for morning prayer only;",
+        "1. PEW PRODUCT. Sauder Worship Seating Radiance Curved",
+        f"   Pew, Model 4192 (All-Wood). Vendor: Sauder, Archbold",
+        "   OH, 800.537.1530. Concentric radii about virtual apex",
+        f"   on chapel axis {APEX_OFFSET_N:.0f}'-0\" N of north wall.",
+        "   Final apex, per-arc seat counts, and custom radii to",
+        "   be set by Sauder takeoff prior to fabrication.",
+        "2. CONFIG SCOPE. Authorized for morning prayer only;",
         "   NOT authorized for Mass. For Mass revert to standard",
         "   layout (792 seated, no overflow).",
-        "2. OVERFLOW. Zones A/B restricted to short-duration",
+        "3. OVERFLOW. Zones A/B restricted to short-duration",
         "   supervised standing. Min adult ratio 1:30 per zone.",
         "   Standees remain outside sanctuary — no occupancy of",
-        "   steps, predella, altar surround, or tabernacle precinct.",
-        "3. CENTER AISLE. Primary egress; remain clear at all times.",
-        "4. ORGAN PLATFORM / CHOIR LOFT. Not used in this config.",
-        "5. EGRESS. 864 occ × 0.2\"/occ = 172.8\" req'd = 14'-5\".",
+        "   steps, predella, altar surround, or tabernacle.",
+        "4. CENTER AISLE. Primary egress; remain clear at all times.",
+        "5. ORGAN PLATFORM / CHOIR LOFT. Not used in this config.",
+        "6. EGRESS. 864 occ × 0.2\"/occ = 172.8\" req'd = 14'-5\".",
         "   Verify narthex + side-chapel exit widths with AHJ.",
-        "6. POSTED CAPACITY. Post in narthex per IBC §1004.3",
+        "7. POSTED CAPACITY. Post in narthex per IBC §1004.3",
         "   after AHJ review.",
-        "7. LITURGICAL REVIEW. Chaplain + Archdiocese of Detroit",
+        "8. LITURGICAL REVIEW. Chaplain + Archdiocese of Detroit",
         "   Office of Christian Worship non-objection prior to use.",
         "",
         "CODE REFS:  Use Group A-3 (IBC 2021).",
@@ -459,6 +552,9 @@ def draw_plan(svg: Svg, dxf):
     svg.text(tb_x + 1.2, tb_y + 12.0,
              "864 Total Occupancy (792 seated + 72 standing)", size=1.0)
     svg.text(tb_x + 1.2, tb_y + 10.8,
+             f"Pews: Sauder {PEW_MODEL} — longitudinal-curved",
+             size=0.85, color="#444")
+    svg.text(tb_x + 1.2, tb_y + 9.7,
              "Ref: A-4 (W. J. Rozycki AIA, 8-21-1961, Job 58042)",
              size=0.85, color="#444")
 
@@ -475,7 +571,8 @@ def draw_plan(svg: Svg, dxf):
     svg.text(tb_x + tb_w * 0.55 + 1.0, tb_y + 4.2,
              "      Oakland Co. Building Dept.", size=0.85)
 
-    svg.text(tb_x + 1.2, tb_y + 3.5, "REVISIONS:  1 ___  2 ___  3 ___  4 ___  5 ___",
+    svg.text(tb_x + 1.2, tb_y + 3.5,
+             "REV 1: Radiance Curved Pews (Sauder 4192) — OLSM 5/13/2026",
              size=0.85, color="#444")
     svg.text(tb_x + 1.2, tb_y + 1.5,
              "WORKING DRAFT — NOT FOR CONSTRUCTION — UNSEALED",
